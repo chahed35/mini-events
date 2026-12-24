@@ -1,6 +1,7 @@
+
 # Mini Events
 
-Application de gestion d'événements.
+Application de gestion d'événements avec React, NestJS et PostgreSQL.
 
 ## Technologies
 
