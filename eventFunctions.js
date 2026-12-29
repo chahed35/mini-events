@@ -17,3 +17,9 @@ export function getTotalSeats(events) {
 export function sortEventsByDate(events) {
     return [...events].sort((a, b) => a.date.localeCompare(b.date));
 }
+export function searchEventByTitle(events, title){
+    return events.filter(event => 
+        event.title.toLowerCase().includes(title.toLowerCase())
+
+    );
+}

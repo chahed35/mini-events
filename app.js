@@ -5,7 +5,8 @@ import {
     getEventById,
     getEventTitles,
     getTotalSeats,
-    sortEventsByDate
+    sortEventsByDate,
+    searchEventByTitle
 } from "./eventFunctions.js";
 
 // 1. Événements GDSC
@@ -27,3 +28,6 @@ console.log(getTotalSeats(events));
 // 5. Tri par date
 console.log("Événements triés par date :");
 console.log(sortEventsByDate(events));
+//6.Recherche react 
+console.log("Résultat de la recherche React :");
+console.log(searchEventByTitle(events, "React"));
