@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/chahed35/mini-events/issues"
   },
-  "homepage": "https://github.com/chahed35/mini-events#readme"
+  "homepage": "https://github.com/chahed35/mini-events#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
 }

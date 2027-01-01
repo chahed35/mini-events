@@ -1,0 +1,11 @@
+import { events } from "./events.js";
+import { getEventTitles, getEventById, getTotalSeats, sortEventsByDate, getGDSCEvents, searchEventByTitle } from "./eventFunctions.js";
+console.log(getEventTitles(events));
+console.log(getEventById(events, 1));
+console.log(getEventById(events, 100));
+console.log(`Total des places : ${getTotalSeats(events)}`);
+console.log(getEventTitles(sortEventsByDate(events)));
+const reversed = [...events].reverse();
+console.log(getEventTitles(sortEventsByDate(reversed)));
+console.log("GDSC :", getEventTitles(getGDSCEvents(events)));
+console.log("Recherche :", getEventTitles(searchEventByTitle(events, "workshop")));
